@@ -3,7 +3,7 @@ MISE_USE_VERSIONS_HOST = "0"
 
 [tools]
 actionlint = "latest"
-hk = "latest"
+hk = { version = "latest", minimum_release_age = "0s" }
 lua = "5.4"
 lua-language-server = "latest"
 pkl = "latest"
