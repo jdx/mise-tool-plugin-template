@@ -18,4 +18,7 @@ jobs:
       - uses: jdx/mise-action@v2
       - run: mise run ci
         env:
+          # hk prints GitHub annotations, which GitHub reads only at the start of
+          # a line, so keep mise from labelling each line.
+          MISE_TASK_OUTPUT: interleave
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
